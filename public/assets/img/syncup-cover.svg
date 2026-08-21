@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">SyncUp project cover</title>
+  <desc id="desc">A warm luxury project cover for SyncUp.</desc>
+  <rect width="1200" height="900" fill="#211c18"/>
+  <circle cx="920" cy="180" r="260" fill="#7d4b4b" opacity=".65"/>
+  <circle cx="920" cy="180" r="180" fill="none" stroke="#b08d57" stroke-width="2" opacity=".8"/>
+  <circle cx="920" cy="180" r="110" fill="none" stroke="#f7f1e7" stroke-width="1" opacity=".45"/>
+  <path d="M0 710 C240 590 380 790 620 650 S1000 540 1200 650" fill="none" stroke="#b08d57" stroke-width="2" opacity=".6"/>
+  <path d="M0 770 C240 650 380 850 620 710 S1000 600 1200 710" fill="none" stroke="#f7f1e7" stroke-width="1" opacity=".3"/>
+  <text x="90" y="500" fill="#b08d57" font-family="Georgia, serif" font-size="116" font-weight="400">SyncUp</text>
+  <text x="96" y="555" fill="#f7f1e7" font-family="Arial, sans-serif" font-size="18" letter-spacing="7">WEB APPLICATION</text>
+  <text x="96" y="805" fill="#b7aa9a" font-family="Arial, sans-serif" font-size="16" letter-spacing="4">CONNECT · COLLABORATE · CREATE</text>
+</svg>
