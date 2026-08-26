@@ -2,7 +2,7 @@ import { createServer } from 'node:http';
 import { spawn } from 'node:child_process';
 
 const routes = {
-  'GET /api/portfolio': './api/portfolio.js',
+  // 'GET /api/portfolio': './api/portfolio.js',
   'GET /api/auth/me': './api/auth/me.js',
   'GET /api/auth/status': './api/auth/status.js',
   'POST /api/auth/login': './api/auth/login.js',

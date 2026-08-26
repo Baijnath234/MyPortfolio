@@ -54,7 +54,7 @@ The admin login has a **Forgot password?** flow. In production, configure `RESEN
 
 ## API routes
 
-- `GET /api/portfolio` - public portfolio data
+<!-- - `GET /api/portfolio` - public portfolio data -->
 - `POST /api/auth/login` - creates an HTTP-only session cookie
 - `GET /api/auth/status` - reports whether first-admin setup is required
 - `POST /api/auth/register` - creates the first admin only

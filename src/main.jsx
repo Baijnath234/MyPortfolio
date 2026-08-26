@@ -736,16 +736,16 @@ function App() {
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
-  useEffect(() => {
-    fetch("/api/portfolio")
-      .then((response) =>
-        response.ok
-          ? response.json()
-          : Promise.reject(new Error("Database not configured")),
-      )
-      .then(setPortfolio)
-      .catch(() => {});
-  }, []);
+  // useEffect(() => {
+  //   fetch("/api/portfolio")
+  //     .then((response) =>
+  //       response.ok
+  //         ? response.json()
+  //         : Promise.reject(new Error("Database not configured")),
+  //     )
+  //     .then(setPortfolio)
+  //     .catch(() => {});
+  // }, []);
 
   if (window.location.pathname.startsWith("/admin")) {
     return <AdminPanel data={portfolio} setData={setPortfolio} />;
@@ -1159,8 +1159,9 @@ function App() {
               <Link2 />
             </a>
             <a
-              href="/assets/pdf/Baijnath-Kumar-Resume.pdf"
-              download="Baijnath-Kumar-Resume.pdf"
+              href="/assets/pdf/Baijnath_Kumar_Resume_JavaFullStack.pdf"
+              download="Baijnath_Kumar_Resume_JavaFullStack.pdf"
+              type="application/pdf"
               aria-label="Download resume"
             >
               <Download />
